@@ -24,53 +24,130 @@
     <section class="page-header">
       <div class="container">
         <h1>Portfolio</h1>
-        <p>Các đồ án nhóm và dự án cá nhân nổi bật trong quá trình học tập.</p>
+        <p>Quá trình thiết kế, lập trình và hoàn thiện sản phẩm thực tế.</p>
       </div>
     </section>
 
     <section class="section-padding">
-      <div class="container grid-3">
-        <!-- Dự án 1 -->
-        <div class="project-card">
-          <img src="images/cho-cu.png" alt="CHỢ CŨ">
-          <div class="project-body">
-            <div class="project-tag">Đồ án nhóm · HTML, CSS, JavaScript</div>
-            <h3>CHỢ CŨ – Website mua bán đồ cũ</h3>
-            <p><strong>Giới thiệu:</strong> Phát triển nền tảng thương mại điện tử mua bán đồ cũ, kết nối người mua và người bán trực tuyến.</p>
-            <p><strong>Nhiệm vụ trọng tâm:</strong> Xây dựng hệ thống điều hướng giao diện, tối ưu hóa luồng tương tác DOM phức tạp cho trang quản lý sản phẩm cá nhân, biểu mẫu đăng bán sản phẩm và các module thông báo thời gian thực.</p>
-            <p><strong>Kết quả đạt được:</strong> Giải quyết bài toán đồng bộ hóa trạng thái giao diện phía client, kiểm soát xung đột CSS và tích hợp hiệu quả code giữa các thành viên trong nhóm.</p>
+      <div class="container portfolio-container">
+        <!-- DỰ ÁN 1: CHỢ CŨ STORE -->
+        <div class="project-showcase-header">
+          <span class="project-badge">HTML · CSS · JavaScript</span>
+          <h2>Quá trình xây dựng website Chợ Cũ Store</h2>
+          <p class="project-summary">
+            Dự án nền tảng mua bán, trao đổi đồ cũ trực tuyến thực hiện theo nhóm 4 thành viên. Trong dự án này, mình trực tiếp đảm nhận xây dựng trang giỏ hàng (<code>cart.html</code>, <code>cart.js</code>), hệ thống tin nhắn (<code>messages.html</code>, <code>inbox-pages.js</code>), bộ đếm thông báo động trên thanh điều hướng (<code>header-badges.js</code>) và biên soạn báo cáo tổng kết.
+          </p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/cho-cu-1.png" alt="Tổ chức cấu trúc thư mục dự án">
+            </div>
+            <span class="step-tag">Bước 1</span>
+            <h3>Tổ chức cấu trúc & Phân chia module</h3>
+            <p>Thiết lập cây thư mục chuẩn gồm HTML, CSS, JS và phân công rõ các trang chức năng cho từng thành viên trong nhóm.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/cho-cu-2.png" alt="Xây dựng giao diện trang Giỏ hàng">
+            </div>
+            <span class="step-tag">Bước 2</span>
+            <h3>Dựng giao diện Giỏ hàng & Hộp thư</h3>
+            <p>Thiết kế bố cục trang Giỏ hàng và trang Tin nhắn trực quan, hiển thị rõ thông tin sản phẩm, giá bán và nút thao tác.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/cho-cu-3.png" alt="Lập trình logic JavaScript">
+            </div>
+            <span class="step-tag">Bước 3</span>
+            <h3>Lập trình logic & Lưu trữ dữ liệu</h3>
+            <p>Viết mã JavaScript xử lý thao tác DOM, lưu trạng thái giỏ hàng qua <code>localStorage</code> và cập nhật badge thông báo tức thì.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/cho-cu-4.png" alt="Hoàn thiện sản phẩm và báo cáo">
+            </div>
+            <span class="step-tag">Bước 4</span>
+            <h3>Kiểm thử đồng bộ & Hoàn thiện</h3>
+            <p>Ghép nối toàn bộ giao diện, kiểm thử luồng thêm/xóa sản phẩm mượt mà trên trình duyệt và hoàn tất báo cáo đồ án.</p>
           </div>
         </div>
 
-        <!-- Dự án 2 -->
-        <div class="project-card">
-          <img src="images/quan-ly-bong-da.png" alt="Quản lý giải bóng đá">
-          <div class="project-body">
-            <div class="project-tag">Đồ án cơ sở dữ liệu · SQL Server</div>
-            <h3>QUẢN LÝ GIẢI BÓNG ĐÁ</h3>
-            <p><strong>Giới thiệu:</strong> Xây dựng hệ thống cơ sở dữ liệu quan hệ quản lý toàn diện lịch thi đấu, bảng xếp hạng và thông tin đội bóng.</p>
-            <p><strong>Nhiệm vụ trọng tâm:</strong> Phân tích mô hình thực thể kết hợp (ERD), thiết kế tối ưu các ràng buộc toàn vẹn phức tạp, khóa ngoại đa tầng và viết các câu lệnh truy vấn SQL nâng cao (Stored Procedures, Triggers) để xử lý tự động bảng xếp hạng và thẻ phạt.</p>
-            <p><strong>Kết quả đạt được:</strong> Đảm bảo cơ sở dữ liệu hoạt động ổn định, loại bỏ dư thừa dữ liệu và giải quyết chính xác các bài toán ràng buộc nghiệp vụ thể thao khắc nghiệt.</p>
-          </div>
+        <!-- DỰ ÁN 2: QUẢN LÝ GIẢI BÓNG ĐÁ (SQL SERVER) -->
+        <div class="project-showcase-header" style="margin-top: 72px;">
+          <span class="project-badge">SQL Server · Cơ sở dữ liệu</span>
+          <h2>Thiết kế & Truy vấn CSDL Quản lý giải bóng đá</h2>
+          <p class="project-summary">
+            Đồ án môn Hệ quản trị cơ sở dữ liệu xây dựng hệ thống lưu trữ và xử lý nghiệp vụ giải bóng đá gồm các thực thể mùa giải, vòng đấu, sân vận động, đội bóng, cầu thủ, trọng tài, trận đấu và sự kiện trận. Mình trực tiếp thiết kế sơ đồ, viết script tạo bảng kèm ràng buộc toàn vẹn, xây dựng View xếp hạng và Stored Procedure truy vấn dữ liệu.
+          </p>
         </div>
 
-        <!-- Dự án 3 -->
-        <div class="project-card">
-          <img src="images/web-tieng-anh.png" alt="Web học tiếng Anh">
-          <div class="project-body">
-            <div class="project-tag">Đồ án cá nhân · HTML, CSS, JavaScript</div>
-            <h3>WEB HỌC TIẾNG ANH – Website học tập</h3>
-            <p><strong>Giới thiệu:</strong> Xây dựng ứng dụng web hỗ trợ người dùng học từ vựng trực quan và theo dõi tiến độ luyện tập hằng ngày.</p>
-            <p><strong>Nhiệm vụ trọng tâm:</strong> Thiết kế kiến trúc giao diện responsive hoàn toàn từ đầu, lập trình logic xử lý tính năng tra cứu từ vựng thông minh và hệ thống lưu trữ trạng thái học tập cá nhân bằng JavaScript.</p>
-            <p><strong>Kết quả đạt được:</strong> Nâng cao năng lực tự thiết kế và hoàn thiện một sản phẩm phần mềm chuẩn chỉnh từ ý tưởng ban đầu đến mã nguồn thực tế.</p>
+        <div class="timeline-grid">
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/bong-da-1.png" alt="Sơ đồ thiết kế cơ sở dữ liệu giải bóng đá">
+            </div>
+            <span class="step-tag">Bước 1</span>
+            <h3>Thiết kế sơ đồ thực thể & Quan hệ</h3>
+            <p>Xác định các bảng như <code>TRAN_DAU</code>, <code>DOI_BONG</code>, <code>CAU_THU</code>, <code>TRONG_TAI</code>, <code>SAN_VAN_DONG</code> cùng khóa chính, khóa ngoại và kiểu dữ liệu.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/bong-da-2.png" alt="Script SQL tạo bảng và ràng buộc dữ liệu">
+            </div>
+            <span class="step-tag">Bước 2</span>
+            <h3>Tạo bảng & Ràng buộc toàn vẹn</h3>
+            <p>Viết lệnh <code>CREATE TABLE</code> trong <code>02_Bang.sql</code> kèm ràng buộc <code>PRIMARY KEY</code>, <code>DEFAULT</code> và <code>CHECK</code> kiểm soát dữ liệu hợp lệ.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/bong-da-3.png" alt="View xếp hạng các đội bóng trong SQL Server">
+            </div>
+            <span class="step-tag">Bước 3</span>
+            <h3>Xây dựng View thống kê bảng xếp hạng</h3>
+            <p>Dùng CTE và <code>CASE WHEN</code> trong <code>vw_BangXepHang</code> để tính số trận, thắng, hòa, thua, bàn thắng/thua và điểm theo từng mùa giải.</p>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-img-box" onclick="openImgModal(this)">
+              <img src="images/bong-da-4.png" alt="Stored Procedure danh sách trận đấu theo mùa giải">
+            </div>
+            <span class="step-tag">Bước 4</span>
+            <h3>Lập trình Stored Procedure & Kiểm tra lỗi</h3>
+            <p>Xây dựng <code>sp_DanhSachTranTheoMuaGiai</code> kết hợp <code>INNER JOIN</code>, kiểm tra tham số đầu vào và bắn lỗi chuẩn bằng <code>THROW</code>.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="img-modal" id="imgModal" onclick="closeImgModal()">
+    <img id="modalImg" src="" alt="Xem phóng to">
+  </div>
+
   <footer class="footer">
     <p>© 2026 Nguyễn Lưu Trung Tính - Portfolio cá nhân</p>
   </footer>
+
+  <script>
+    function openImgModal(box) {
+      const img = box.querySelector('img');
+      const modal = document.getElementById('imgModal');
+      const modalImg = document.getElementById('modalImg');
+      modalImg.src = img.src;
+      modalImg.alt = img.alt;
+      modal.classList.add('active');
+    }
+
+    function closeImgModal() {
+      document.getElementById('imgModal').classList.remove('active');
+    }
+  </script>
 </body>
 </html>
